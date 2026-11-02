@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Duplicate archives (extracted copy is committed instead)
+*.zip
+*.zip_old
+
+# Dataset file no notebook reads
+glioma+grading+clinical+and+mutation+features+dataset/TCGA_GBM_LGG_Mutations_all.csv
